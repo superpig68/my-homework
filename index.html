@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>superpig超级乔治 - 个人主页</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // 自定义深蓝色主色调
+                        deepblue: {
+                            500: '#0F3460',
+                            600: '#0A244B',
+                            700: '#071A38'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            /* 自定义工具类 */
+            .icon-asymmetry {
+                transform: rotate(-8deg) scale(1.1);
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-deepblue-600 min-h-screen flex flex-col items-center justify-center text-white p-4">
+    <!-- 页面容器 -->
+    <div class="max-w-3xl w-full bg-deepblue-500 rounded-2xl shadow-2xl p-8 md:p-12">
+        <!-- 不对称图标区域 -->
+        <div class="flex justify-between items-start mb-8">
+            <div class="icon-asymmetry bg-yellow-400 text-deepblue-700 rounded-full w-16 h-16 flex items-center justify-center text-3xl">
+                <i class="fa-solid fa-pig"></i>
+            </div>
+            <div class="bg-yellow-400/20 rounded-lg px-4 py-2 text-sm">
+                <i class="fa-solid fa-star text-yellow-400 mr-2"></i>
+                个性主页 v1.0
+            </div>
+        </div>
+
+        <!-- 公告栏 -->
+        <div class="bg-deepblue-700/80 border-l-4 border-yellow-400 rounded-r-lg px-6 py-4 mb-8">
+            <p class="text-lg font-medium">📢 公告</p>
+            <p class="mt-2 text-white/90">欢迎来到superpig超级乔治的个人主页</p>
+        </div>
+
+        <!-- 个人名称 -->
+        <h1 class="text-[clamp(2rem,5vw,3rem)] font-bold text-shadow mb-6">superpig超级乔治</h1>
+
+        <!-- 个人简介 -->
+        <div class="bg-deepblue-700/50 rounded-xl p-6 mb-8">
+            <h2 class="text-xl font-semibold mb-3 flex items-center">
+                <i class="fa-solid fa-user-pen text-yellow-400 mr-3"></i>
+                个人简介
+            </h2>
+            <p class="text-white/80 text-lg">我爱吃banana 🍌</p>
+        </div>
+
+        <!-- B站按钮 -->
+        <a href="https://space.bilibili.com/3546832376433080" 
+           target="_blank" 
+           class="inline-flex items-center justify-center bg-[#FB7299] hover:bg-[#F75481] transition-all duration-300 rounded-lg px-8 py-3 text-lg font-medium shadow-lg hover:shadow-xl">
+            <i class="fa-brands fa-bilibili mr-3 text-xl"></i>
+            我的b站
+        </a>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="mt-8 text-white/60 text-sm">
+        © 2026 superpig超级乔治 版权所有
+    </footer>
+</body>
+</html>
